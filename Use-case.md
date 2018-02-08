@@ -17,3 +17,5 @@
     * Включить
     * Выключить
 
+## Диаграмма ##
+![use case 1](https://user-images.githubusercontent.com/6237552/35965966-8859c148-0ccd-11e8-8000-efd1d3b38b33.png)
