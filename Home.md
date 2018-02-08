@@ -1,4 +1,4 @@
-![web_logo](https://user-images.githubusercontent.com/6237552/35766433-b00ca71a-08e9-11e8-8f7e-7f30667879ab.png)
+![logo](https://user-images.githubusercontent.com/6237552/35970354-257755fa-0cdb-11e8-874d-6903c3e3bb1a.png)
 
 Добро пожаловать на Вики, здесь хранится и ведется документации для разработки проекта
 
